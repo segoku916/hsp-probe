@@ -1,0 +1,8 @@
+{
+  "name": "hsp-probe",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "*"
+  }
+}
